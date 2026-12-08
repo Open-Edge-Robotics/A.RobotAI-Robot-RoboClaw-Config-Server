@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1222"/>
+      <stop offset="100%" stop-color="#16243A"/>
+    </linearGradient>
+    <linearGradient id="gearGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#2178FF"/>
+    </linearGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gearHole">
+      <rect width="1024" height="1024" fill="white"/>
+      <circle cx="512" cy="512" r="193" fill="black"/>
+    </mask>
+  </defs>
+
+  <!-- Rounded Squircle Background -->
+  <rect x="32" y="32" width="960" height="960" rx="216" fill="url(#bgGrad)" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="6"/>
+  <circle cx="512" cy="512" r="360" fill="url(#centerGlow)"/>
+
+  <!-- 6-Tooth Config Gear -->
+  <g fill="url(#gearGrad)" mask="url(#gearHole)">
+    <circle cx="512" cy="512" r="291"/>
+    <g transform="translate(512 512)">
+      <rect x="-62" y="-377" width="124" height="160" rx="62" transform="rotate(0)"/>
+      <rect x="-62" y="-377" width="124" height="160" rx="62" transform="rotate(60)"/>
+      <rect x="-62" y="-377" width="124" height="160" rx="62" transform="rotate(120)"/>
+      <rect x="-62" y="-377" width="124" height="160" rx="62" transform="rotate(180)"/>
+      <rect x="-62" y="-377" width="124" height="160" rx="62" transform="rotate(240)"/>
+      <rect x="-62" y="-377" width="124" height="160" rx="62" transform="rotate(300)"/>
+    </g>
+  </g>
+
+  <!-- Inner Visor Core -->
+  <circle cx="512" cy="512" r="180" fill="#0A1220" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="6"/>
+
+  <!-- AI Robot Dual Eyes -->
+  <g>
+    <rect x="426" y="463" width="44" height="98" rx="22" fill="#00E5FF"/>
+    <rect x="437" y="478" width="22" height="60" rx="11" fill="#BEFAFF" fill-opacity="0.9"/>
+    <rect x="554" y="463" width="44" height="98" rx="22" fill="#00E5FF"/>
+    <rect x="565" y="478" width="22" height="60" rx="11" fill="#BEFAFF" fill-opacity="0.9"/>
+  </g>
+</svg>
